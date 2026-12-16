@@ -1,0 +1,42 @@
+.body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: blue;
+    margin: 0px;
+    
+}
+headerfooter{
+   background-color: aquamarine;
+   color: white;
+   text-align: center;
+   padding: 20px;
+}
+nav ul{
+   list-style: none;
+   display: flex;
+   background-color: #333;
+   padding: 10px;
+   justify-content: center;
+}
+nav ul li{
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+table,th, td{
+ border: 1px solid black;
+padding: 10px;
+}
+input,select,textarea{
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    box-sizing: border-box;
+}
+ submit button{
+    width: 100px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+input[type="submit"]{
+
+}
